@@ -5,7 +5,7 @@
     "description": "Client-side waypoints with floating labels, player heads and sharing through chat.",
     "version": "${version}",
     "mcversion": "${mcversion}",
-    "url": "https://github.com/swag10bala/waypoints-mod",
+    "url": "https://github.com/swag10bala/modern-waypoints",
     "updateUrl": "",
     "authorList": [
       "swag10bala"

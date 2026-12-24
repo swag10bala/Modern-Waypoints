@@ -11,8 +11,8 @@
 | Icon | `icon.png` |
 | Environment | Client-side only |
 | License | MIT |
-| Source code | https://github.com/swag10bala/waypoints-mod |
-| Issue tracker | https://github.com/swag10bala/waypoints-mod/issues |
+| Source code | https://github.com/swag10bala/modern-waypoints |
+| Issue tracker | https://github.com/swag10bala/modern-waypoints/issues |
 
 Na galeria, coloque prints do jogo: uma placa de longe, uma de perto (transparente), a lista e as configurações.
 
