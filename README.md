@@ -5,6 +5,19 @@
 Mod client-side para criar, ver e compartilhar waypoints. Cada waypoint aparece no mundo como uma
 "placa" flutuante com a cabeça de quem criou, o nome e a distância.
 
+![Placa de um waypoint no mundo](docs/images/plate.webp)
+
+## Baixar e instalar
+
+1. Baixe o jar em [Releases](https://github.com/swag10bala/modern-waypoints/releases/latest).
+2. Coloque na pasta `mods` do Minecraft 1.8.9 com Fabric/Ornithe (por exemplo, o OneClient).
+
+O jar para Fabric **não abre no Forge**. Para usar no Forge, compile o projeto (veja [Compilar](#compilar)).
+
+| Criar waypoint | Configurações |
+|---|---|
+| ![Tela de criar waypoint](docs/images/create.png) | ![Tela de configurações](docs/images/settings.webp) |
+
 ## Como usar
 
 | Tecla | Ação |
@@ -42,6 +55,12 @@ Não atualize o Gradle além da 8.8: com versões mais novas, o Loom 0.10 gera u
 ```
 
 O jar fica em `build/libs/ModernWaypoints.jar`. Para abrir o Minecraft com o mod: `./gradlew runClient`.
+
+### Versão Fabric/Ornithe
+
+O código fica em `fabric/`. Os arquivos em comum são cópias dos de `src/`, então mudanças precisam ser feitas nos dois lugares.
+No lugar dos eventos do Forge, ela usa os mixins de `com.waypoints.mixin`. Para compilar, use `fabric/build.ps1`; o começo
+do script lista as ferramentas necessárias, que não estão no repositório.
 
 ## Onde mexer
 

@@ -1,0 +1,74 @@
+# Modern Waypoints - textos em português.
+
+key.categories.waypoints=Modern Waypoints
+key.waypoints.create=Criar waypoint
+key.waypoints.list=Abrir lista de waypoints
+
+gui.waypoints.nav.waypoints=Waypoints (%s)
+gui.waypoints.nav.settings=Configurações
+
+gui.waypoints.list.title=Waypoints
+gui.waypoints.list.empty=Nenhum waypoint ainda. Clique em "Novo waypoint".
+gui.waypoints.list.add=Novo waypoint
+gui.waypoints.list.showAll=Mostrar todos
+gui.waypoints.list.hideAll=Ocultar todos
+gui.waypoints.row.show=Mostrar
+gui.waypoints.row.hide=Ocultar
+gui.waypoints.row.edit=Editar
+gui.waypoints.row.copy=Copiar
+gui.waypoints.row.delete=Apagar
+gui.waypoints.row.confirmDelete=Certeza?
+
+gui.waypoints.settings.title=Configurações
+gui.waypoints.settings.saved=As mudanças são salvas sozinhas.
+gui.waypoints.settings.reset=Restaurar padrão
+gui.waypoints.section.plate=Placa do waypoint
+gui.waypoints.section.menu=Menus
+
+option.waypoints.labelScale=Tamanho
+option.waypoints.labelPadding=Espaçamento
+option.waypoints.labelOpacity=Opacidade do fundo
+option.waypoints.labelFadeDistance=Transparente a partir de (blocos)
+option.waypoints.labelNearOpacity=Opacidade de perto
+option.waypoints.labelCornerRadius=Arredondamento
+option.waypoints.accentStyle=Destaque da cor
+option.waypoints.accentStyle.line=Linha embaixo
+option.waypoints.accentStyle.outline=Borda
+option.waypoints.accentStyle.none=Nenhum
+option.waypoints.showOwnerHead=Mostrar cabeça do dono
+option.waypoints.menuOpacity=Opacidade do fundo
+option.waypoints.menuCornerRadius=Arredondamento dos painéis
+option.waypoints.buttonCornerRadius=Arredondamento dos botões
+
+gui.waypoints.editor.create=Novo waypoint
+gui.waypoints.editor.edit=Editar waypoint
+gui.waypoints.editor.name=Nome
+gui.waypoints.editor.group=Grupo
+gui.waypoints.editor.coords=Coordenadas (X, Y, Z)
+gui.waypoints.editor.here=Aqui
+gui.waypoints.editor.dimension=Dimensão
+gui.waypoints.editor.display=Exibição
+gui.waypoints.editor.showText=Mostrar nome
+gui.waypoints.editor.showDistance=Mostrar distância
+gui.waypoints.editor.directionOnly=Só quando eu olhar para ele
+gui.waypoints.editor.color=Cor
+gui.waypoints.editor.copy=Copiar código
+gui.waypoints.editor.cancel=Cancelar
+gui.waypoints.editor.save=Salvar
+gui.waypoints.editor.createButton=Criar
+gui.waypoints.editor.invalidCoords=As coordenadas precisam ser números.
+
+gui.waypoints.share.title=Adicionar waypoint de %s?
+gui.waypoints.share.yes=Adicionar
+gui.waypoints.share.no=Ignorar
+
+dimension.waypoints.overworld=Overworld
+dimension.waypoints.nether=Nether
+dimension.waypoints.end=End
+dimension.waypoints.other=Dimensão %s
+
+chat.waypoints.prefix=[Modern Waypoints]
+chat.waypoints.copied=Código copiado. Cole no chat para compartilhar o waypoint.
+chat.waypoints.sharedAdded=Waypoint compartilhado adicionado.
+chat.waypoints.sharedReceived=%s compartilhou um waypoint: %s (clique para adicionar)
+chat.waypoints.sharedHover=Clique para ver este waypoint

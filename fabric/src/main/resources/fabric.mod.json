@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "waypoints",
+  "version": "1.2.0",
+  "name": "Modern Waypoints",
+  "description": "Client-side waypoints with floating labels, player heads and sharing through chat.",
+  "authors": ["swag10bala"],
+  "contact": {
+    "sources": "https://github.com/swag10bala/modern-waypoints"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "mixins": ["waypoints.mixins.json"],
+  "depends": {
+    "minecraft": "1.8.9",
+    "fabricloader": ">=0.16.0"
+  }
+}

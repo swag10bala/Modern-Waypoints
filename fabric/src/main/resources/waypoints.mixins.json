@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.waypoints.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+    "EntityPlayerSPMixin",
+    "EntityRendererMixin",
+    "GuiNewChatMixin",
+    "MinecraftMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

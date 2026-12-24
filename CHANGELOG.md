@@ -10,6 +10,7 @@
 - Color palette with 9 colors, a "Here" button to use your position, and Tab / Enter / Esc support in the editor.
 - Copy button on each waypoint, and a "Restore defaults" button in the settings.
 - English and Brazilian Portuguese translations.
+- Fabric (Ornithe) version for Minecraft 1.8.9.
 
 ### Changed
 - The mod is now called Modern Waypoints.

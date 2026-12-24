@@ -1,0 +1,74 @@
+# Modern Waypoints - English texts. Copy this file to add a language (e.g. es_ES.lang).
+
+key.categories.waypoints=Modern Waypoints
+key.waypoints.create=Create waypoint
+key.waypoints.list=Open waypoint list
+
+gui.waypoints.nav.waypoints=Waypoints (%s)
+gui.waypoints.nav.settings=Settings
+
+gui.waypoints.list.title=Waypoints
+gui.waypoints.list.empty=No waypoints yet. Click "Add waypoint" to create one.
+gui.waypoints.list.add=Add waypoint
+gui.waypoints.list.showAll=Show all
+gui.waypoints.list.hideAll=Hide all
+gui.waypoints.row.show=Show
+gui.waypoints.row.hide=Hide
+gui.waypoints.row.edit=Edit
+gui.waypoints.row.copy=Copy
+gui.waypoints.row.delete=Delete
+gui.waypoints.row.confirmDelete=Sure?
+
+gui.waypoints.settings.title=Settings
+gui.waypoints.settings.saved=Changes are saved automatically.
+gui.waypoints.settings.reset=Restore defaults
+gui.waypoints.section.plate=Waypoint plate
+gui.waypoints.section.menu=Menus
+
+option.waypoints.labelScale=Size
+option.waypoints.labelPadding=Padding
+option.waypoints.labelOpacity=Background opacity
+option.waypoints.labelFadeDistance=Fade when closer than (blocks)
+option.waypoints.labelNearOpacity=Opacity up close
+option.waypoints.labelCornerRadius=Corner radius
+option.waypoints.accentStyle=Color accent
+option.waypoints.accentStyle.line=Bottom line
+option.waypoints.accentStyle.outline=Outline
+option.waypoints.accentStyle.none=None
+option.waypoints.showOwnerHead=Show owner head
+option.waypoints.menuOpacity=Background opacity
+option.waypoints.menuCornerRadius=Panel corner radius
+option.waypoints.buttonCornerRadius=Button corner radius
+
+gui.waypoints.editor.create=New waypoint
+gui.waypoints.editor.edit=Edit waypoint
+gui.waypoints.editor.name=Name
+gui.waypoints.editor.group=Group
+gui.waypoints.editor.coords=Coordinates (X, Y, Z)
+gui.waypoints.editor.here=Here
+gui.waypoints.editor.dimension=Dimension
+gui.waypoints.editor.display=Display
+gui.waypoints.editor.showText=Show name
+gui.waypoints.editor.showDistance=Show distance
+gui.waypoints.editor.directionOnly=Only when looking at it
+gui.waypoints.editor.color=Color
+gui.waypoints.editor.copy=Copy share code
+gui.waypoints.editor.cancel=Cancel
+gui.waypoints.editor.save=Save
+gui.waypoints.editor.createButton=Create
+gui.waypoints.editor.invalidCoords=Coordinates must be numbers.
+
+gui.waypoints.share.title=Add waypoint shared by %s?
+gui.waypoints.share.yes=Add
+gui.waypoints.share.no=Ignore
+
+dimension.waypoints.overworld=Overworld
+dimension.waypoints.nether=Nether
+dimension.waypoints.end=End
+dimension.waypoints.other=Dimension %s
+
+chat.waypoints.prefix=[Modern Waypoints]
+chat.waypoints.copied=Share code copied. Paste it in chat to share the waypoint.
+chat.waypoints.sharedAdded=Shared waypoint added.
+chat.waypoints.sharedReceived=%s shared a waypoint: %s (click to add)
+chat.waypoints.sharedHover=Click to review this waypoint
